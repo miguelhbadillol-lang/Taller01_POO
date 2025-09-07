@@ -12,3 +12,4 @@
 /Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.pdb
 /Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.genruntimeconfig.cache
 /Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/ref/Taller01.dll
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.sourcelink.json

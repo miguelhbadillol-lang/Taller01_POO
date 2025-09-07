@@ -5,47 +5,62 @@ namespace Taller01
 {
     public class Time
     {
-        
-        // Fields
+        //Fields 
         private int _hour;
         private int _millisecond;
         private int _minute;
         private int _second;
 
-        // Properties
+        //Properties 
         public int Hour
         {
             get => _hour;
-            set { if (ValidHour(value)) _hour = value; }
+            set
+            {
+                if (!ValidHour(value)) throw new Exception($"The hour: {value}, is not valid.");
+                _hour = value;
+            }
         }
 
         public int Millisecond
         {
             get => _millisecond;
-            set { if (ValidMillisecond(value)) _millisecond = value; }
+            set
+            {
+                if (!ValidMillisecond(value)) throw new Exception($"The millisecond: {value}, is not valid.");
+                _millisecond = value;
+            }
         }
 
         public int Minute
         {
             get => _minute;
-            set { if (ValidMinute(value)) _minute = value; }
+            set
+            {
+                if (!ValidMinute(value)) throw new Exception($"The minute: {value}, is not valid.");
+                _minute = value;
+            }
         }
 
         public int Second
         {
             get => _second;
-            set { if (ValidSecond(value)) _second = value; }
+            set
+            {
+                if (!ValidSecond(value)) throw new Exception($"The second: {value}, is not valid.");
+                _second = value;
+            }
         }
 
-        // Methods
+        //Methods
 
         
         public Time Add(Time other)
         {
-            if (other == null) return new Time();
-
+            if (other == null) throw new ArgumentNullException(nameof(other));
             const int MILLIS_PER_DAY = 24 * 60 * 60 * 1000;
-            int total = (this.ToMilliseconds() + other.ToMilliseconds()) % MILLIS_PER_DAY;
+
+            int total = (ToMilliseconds() + other.ToMilliseconds()) % MILLIS_PER_DAY;
 
             int h  =  total / 3_600_000; total %= 3_600_000;
             int m  =  total /    60_000; total %=    60_000;
@@ -58,9 +73,9 @@ namespace Taller01
         
         public bool IsOtherDay(Time other)
         {
-            if (other == null) return false;
+            if (other == null) throw new ArgumentNullException(nameof(other));
             const int MILLIS_PER_DAY = 24 * 60 * 60 * 1000;
-            return this.ToMilliseconds() + other.ToMilliseconds() >= MILLIS_PER_DAY;
+            return ToMilliseconds() + other.ToMilliseconds() >= MILLIS_PER_DAY;
         }
 
         // Constructors
@@ -70,6 +85,7 @@ namespace Taller01
         public Time(int hour, int minute, int second) : this(hour, minute, second, 0) { }
         public Time(int hour, int minute, int second, int millisecond)
         {
+            
             Hour        = hour;
             Minute      = minute;
             Second      = second;
@@ -80,11 +96,11 @@ namespace Taller01
         public int ToMilliseconds()
             => (((_hour * 60) + _minute) * 60 + _second) * 1000 + _millisecond;
 
-       
+        
         public int ToMinutes()
             => (_hour * 60) + _minute;
 
-        
+       
         public int ToSeconds()
             => ((_hour * 60) + _minute) * 60 + _second;
 
@@ -95,10 +111,10 @@ namespace Taller01
             return dt.ToString("hh':'mm':'ss'.'fff tt", CultureInfo.InvariantCulture);
         }
 
-        
+       
         public static bool ValidHour(int h) => h >= 0 && h <= 23;
 
-        
+       
         public static bool ValidMillisecond(int ms) => ms >= 0 && ms <= 999;
 
         
