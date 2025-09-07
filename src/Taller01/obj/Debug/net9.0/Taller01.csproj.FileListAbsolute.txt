@@ -1,0 +1,14 @@
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/bin/Debug/net9.0/Taller01
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/bin/Debug/net9.0/Taller01.deps.json
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/bin/Debug/net9.0/Taller01.runtimeconfig.json
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/bin/Debug/net9.0/Taller01.dll
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/bin/Debug/net9.0/Taller01.pdb
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.GeneratedMSBuildEditorConfig.editorconfig
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.AssemblyInfoInputs.cache
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.AssemblyInfo.cs
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.csproj.CoreCompileInputs.cache
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.dll
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/refint/Taller01.dll
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.pdb
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/Taller01.genruntimeconfig.cache
+/Users/miguelbadillo/Documents/Taller01/src/Taller01/obj/Debug/net9.0/ref/Taller01.dll
